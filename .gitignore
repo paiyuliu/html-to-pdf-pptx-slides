@@ -1,0 +1,14 @@
+# Temporary export artifacts
+*.tmp.pdf
+*.tmp.pptx
+
+# Node / Python caches
+node_modules/
+__pycache__/
+*.pyc
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
